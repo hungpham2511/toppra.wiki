@@ -1,1 +1,3 @@
+See the below diagrams for a high-level overview of `toppra` design. Please note that the design has many areas that are not implemented, thus it serves as a "should-be" spec, rather than documentation of existing code.
+
 [Diagrams](https://www.draw.io/?state=%7B%22folderId%22:%220AAISrwavF5F1Uk9PVA%22,%22action%22:%22create%22,%22userId%22:%22117571196679832892247%22%7D#G1kfZNqgTALGJJC5GUJ1m0DTn7vWhFDmGm)
